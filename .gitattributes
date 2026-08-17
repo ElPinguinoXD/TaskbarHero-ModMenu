@@ -1,2 +1,21 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Compiled release packages
+*.zip
+*.7z
+*.rar
+
+# Executables
+*.exe
+*.dll
+
+# Build / temporary files
+bin/
+obj/
+Release/
+
+# IDE
+.vs/
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
